@@ -1,13 +1,13 @@
 import { useState, type ReactNode } from 'react'
 import { Link, useNavigate, useRouterState } from '@tanstack/react-router'
 import {
-  Activity,
+  // Activity,
   Bot,
   ChevronDown,
   Clock,
-  FileSpreadsheet,
+  // FileSpreadsheet,
   Globe,
-  History,
+  // History,
   LayoutDashboard,
   LogOut,
   Mail,
@@ -44,10 +44,10 @@ const CORE_NAV: NavItem[] = [
   { label: 'Dashboard', to: '/', icon: LayoutDashboard },
   { label: 'Website Accounts', to: '/accounts', icon: Globe },
   { label: 'Email Monitoring', to: '/emails', icon: Mail },
-  { label: 'Excel & Tally', to: '/excel-tally', icon: FileSpreadsheet },
-  { label: 'Agent History', to: '/agent-history', icon: Activity },
-  { label: 'Import History', to: '/import-history', icon: History },
-  { label: 'Settings', to: '/settings', icon: Settings },
+  // { label: 'Excel & Tally', to: '/excel-tally', icon: FileSpreadsheet },
+  // { label: 'Agent History', to: '/agent-history', icon: Activity },
+  // { label: 'Import History', to: '/import-history', icon: History },
+  // { label: 'Settings', to: '/settings', icon: Settings },
 ]
 
 const ADMIN_NAV: NavItem[] = [
